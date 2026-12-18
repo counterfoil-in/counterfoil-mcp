@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "counterfoil": {
+      "type": "streamable-http",
+      "url": "https://counterfoil.in/mcp"
+    }
+  }
+}

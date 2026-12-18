@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "counterfoil": {
+      "type": "http",
+      "url": "https://counterfoil.in/mcp"
+    }
+  }
+}

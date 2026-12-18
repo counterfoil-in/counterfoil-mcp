@@ -1,0 +1,20 @@
+{
+  "name": "counterfoil",
+  "version": "0.4.2",
+  "description": "Connects AI assistants to Counterfoil's verified Indian public regulatory records (Streamable HTTP at https://counterfoil.in/mcp, no sign-in for 10 public tools): NPPA medicine prices & DPCO ceilings (98,955 packs), CDSCO failed drug batches (8,723 alerts), and US FDA inspection, FEI warning-letter, Form 483, and address-verified import-alert records for all 1,033 FDA-registered Indian drug plants.",
+  "author": {
+    "name": "Counterfoil",
+    "url": "https://counterfoil.in"
+  },
+  "homepage": "https://counterfoil.in/mcp/",
+  "repository": "https://github.com/counterfoil-in/counterfoil-mcp",
+  "license": "MIT",
+  "keywords": [
+    "counterfoil",
+    "nppa",
+    "cdsco",
+    "us-fda",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}
